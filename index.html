@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAYKON SOLAR | Clean Energy. Brighter Future. — Solar EPC in Kurnool &amp; Anantapur</title>
+  <meta name="description" content="RAYKON SOLAR (RAYKON POWER SYSTEM) designs, installs, and maintains residential, commercial, and industrial solar power systems across Kurnool and Anantapur with 5+ years experience and 620+ installations.">
+  <meta name="keywords" content="RAYKON SOLAR, RAYKON POWER SYSTEM, Solar EPC Kurnool, Solar Rooftop Anantapur, PM Surya Ghar Kurnool, Commercial Solar Plant Andhra Pradesh">
+  <meta name="theme-color" content="#080808">
+  <meta property="og:title" content="RAYKON SOLAR — Clean Energy. Brighter Future.">
+  <meta property="og:description" content="Trusted Solar EPC, rooftop installations, hybrid solar, and O&amp;M solutions across Kurnool &amp; Anantapur, Andhra Pradesh.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/raykon-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="is-loading">
+
+  <!-- ============ CUSTOM SUN LOADER ============ -->
+  <div id="sun-loader" class="sun-loader" role="status" aria-live="polite" aria-label="Loading RAYKON SOLAR">
+    <div class="sun-loader-inner">
+      <div class="sun-loader-orbit" aria-hidden="true">
+        <span class="sun-emoji">☀️</span>
+      </div>
+      <div class="sun-loader-brand">RAYKON SOLAR</div>
+      <div class="sun-loader-bar" aria-hidden="true">
+        <span class="sun-loader-fill"></span>
+      </div>
+      <div class="sun-loader-sub">INITIALIZING SOLAR EXPERIENCE</div>
+    </div>
+  </div>
+
+  <!-- ============ 16-SECOND CINEMATIC INTRO ============ -->
+  <div id="cinema-intro" class="cinema-intro" aria-label="RAYKON SOLAR 16-second brand film" hidden>
+    <div class="cinema-stage">
+      <video
+        id="intro-video"
+        class="cinema-video"
+        src="title.mp4"
+        poster="k2.png"
+        playsinline
+        muted
+        preload="auto"
+        aria-label="Journey from deep space to the Sun forming the RAYKON SOLAR logo">
+      </video>
+    </div>
+
+    <div class="cinema-controls">
+      <div class="cinema-brand-tag">
+        <span class="cinema-dot" aria-hidden="true"></span>
+        <span>RAYKON SOLAR · BRAND FILM</span>
+      </div>
+      <div class="cinema-actions">
+        <button type="button" id="intro-sound-btn" class="cinema-btn" aria-pressed="false" aria-label="Unmute brand film audio">
+          Sound: Off
+        </button>
+        <button type="button" id="skip-intro-btn" class="cinema-btn cinema-btn-primary">
+          Skip Intro <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="cinema-timeline" aria-hidden="true">
+      <span id="cinema-progress" class="cinema-progress"></span>
+    </div>
+  </div>
+
+  <!-- ============ TOP SCROLL PROGRESS RAIL ============ -->
+  <div class="scroll-progress-bar" aria-hidden="true">
+    <span id="scroll-progress-fill"></span>
+  </div>
+
+  <!-- ============ NAVIGATION BAR ============ -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="RAYKON SOLAR Home">
+        <img src="assets/images/raykon-mark.svg" alt="" class="nav-logo-mark" width="38" height="23">
+        <span class="nav-brand-text">
+          <span class="nav-brand-name">RAYKON SOLAR</span>
+          <span class="nav-brand-tag">CLEAN ENERGY. BRIGHTER FUTURE.</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#story" class="nav-link" data-section="story">Story</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#services" class="nav-link" data-section="services">Solutions</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#why" class="nav-link" data-section="why">Why Us</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+918977728273" class="nav-phone" aria-label="Call RAYKON SOLAR at +91 89777 28273">
+          <span class="nav-phone-dot" aria-hidden="true"></span>
+          <span>+91 89777 28273</span>
+        </a>
+        <button type="button" id="nav-survey-btn" class="btn btn-primary btn-sm">
+          Free Site Survey
+        </button>
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="mobile-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE NAVIGATION DRAWER ============ -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-head">
+        <span class="eyebrow eyebrow-light">Navigation</span>
+        <button type="button" id="mobile-drawer-close" class="mobile-close-btn" aria-label="Close navigation menu">✕</button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+        <a href="#story" class="mobile-nav-link">01 · Our Solar Story</a>
+        <a href="#about" class="mobile-nav-link">02 · Company Overview</a>
+        <a href="#services" class="mobile-nav-link">03 · Services &amp; Solutions</a>
+        <a href="#projects" class="mobile-nav-link">04 · Projects &amp; Installations</a>
+        <a href="#why" class="mobile-nav-link">05 · Why RAYKON SOLAR</a>
+        <a href="#contact" class="mobile-nav-link">06 · Contact &amp; Site Survey</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p class="mobile-drawer-label">Direct Kurnool Office Contact</p>
+        <a href="tel:+918977728273" class="mobile-contact-link">+91 89777 28273</a>
+        <a href="https://wa.me/918977728273" target="_blank" rel="noopener noreferrer" class="mobile-contact-link mobile-wa-link">
+          WhatsApp Consultation →
+        </a>
+        <button type="button" id="mobile-survey-btn" class="btn btn-primary btn-block">
+          Request Free Site Survey
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ============ 1. HERO SECTION ============ -->
+    <section id="hero" class="hero-section">
+      <div class="hero-media" data-parallax="0.18">
+        <img
+          src="assets/images/hero-solar.jpg"
+          alt="Monocrystalline solar photovoltaic panels engineered for reliable power generation"
+          class="hero-bg-img"
+          fetchpriority="high">
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top-meta reveal-hero">
+          <span class="eyebrow eyebrow-light">Solar EPC · Rayalaseema Region</span>
+          <span class="hero-region-pill">Kurnool &amp; Anantapur</span>
+        </div>
+
+        <h1 class="hero-title reveal-hero">
+          Clean Energy.<br>
+          <span class="text-accent">Brighter Future.</span>
+        </h1>
+
+        <p class="hero-subtitle reveal-hero">
+          RAYKON SOLAR (RAYKON POWER SYSTEM) designs, installs and maintains rooftop and industrial solar systems across Kurnool and Anantapur — with 5+ years of hands-on experience and 620+ installations to show for it.
+        </p>
+
+        <div class="hero-cta-group reveal-hero">
+          <a href="#contact" class="btn btn-primary btn-lg" id="hero-contact-cta">
+            Contact Us <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#services" class="btn btn-outline-light btn-lg">
+            Explore Solutions
+          </a>
+          <button type="button" id="openProjectsBtn" class="btn btn-text-light">
+            <span class="btn-sun-dot" aria-hidden="true"></span>
+            See Our Solar Story &amp; Major Plants
+          </button>
+        </div>
+
+        <div class="hero-metrics-grid reveal-hero" id="hero-metrics">
+          <!-- Populated cleanly from config.js with animated counters -->
+          <div class="hero-metric">
+            <div class="metric-value"><span class="counter" data-target="5" data-suffix="+">5+</span></div>
+            <div class="metric-label">Years Experience</div>
+          </div>
+          <div class="hero-metric">
+            <div class="metric-value"><span class="counter" data-target="620" data-suffix="+">620+</span></div>
+            <div class="metric-label">Installations Completed</div>
+          </div>
+          <div class="hero-metric">
+            <div class="metric-value"><span class="counter" data-target="2" data-suffix="">2</span></div>
+            <div class="metric-label">Districts Served</div>
+          </div>
+          <div class="hero-metric">
+            <div class="metric-value"><span class="counter" data-target="200" data-suffix=" KWP">200 KWP</span></div>
+            <div class="metric-label">Largest Rooftop Plant</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#story" class="hero-scroll-cue" aria-label="Scroll to begin the RAYKON SOLAR story">
+        <span class="scroll-cue-text">Scroll to Explore</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ 2. SCROLLYTELLING NARRATIVE SECTION ============ -->
+    <section id="story" class="story-section">
+      <div class="container">
+        <div class="story-intro-head reveal">
+          <span class="eyebrow eyebrow-light">The Solar Narrative</span>
+          <h2 class="section-title light">From sunlight to dependable rooftop power.</h2>
+        </div>
+
+        <div class="story-grid">
+          <!-- Sticky Visual Column -->
+          <div class="story-sticky-col">
+            <div class="story-frame" id="story-visual-frame">
+              <div class="story-frame-images">
+                <img src="k2.png" alt="Solar energy radiating across deep space" class="story-img is-active" data-step="0">
+                <img src="k1.png" alt="Intense solar corona illustrating 20 to 25 years of generation" class="story-img" data-step="1">
+                <img src="assets/images/epc-engineers.jpg" alt="Solar EPC engineer installing monocrystalline panels" class="story-img" data-step="2">
+              </div>
+              <div class="story-frame-overlay" aria-hidden="true"></div>
+              <div class="story-frame-hud">
+                <span class="story-hud-step" id="story-hud-step">CHAPTER 01 / 03</span>
+                <span class="story-hud-caption" id="story-hud-caption">Solar Genesis — Direct Conversion</span>
+              </div>
+            </div>
+            <div class="story-rail" aria-hidden="true">
+              <span class="story-rail-fill" id="story-rail-fill"></span>
+            </div>
+          </div>
+
+          <!-- Scrolling Narrative Steps -->
+          <div class="story-steps-col" id="story-steps-container">
+            <article class="story-step is-active" data-step="0">
+              <div class="story-step-num">01</div>
+              <span class="eyebrow eyebrow-light">Solar Genesis</span>
+              <h3>Harnessing the raw power of the sun.</h3>
+              <p>Solar panels convert sunlight directly into electricity, cutting your dependence on grid power and lowering your monthly electricity bill from day one.</p>
+              <div class="story-step-media-mobile">
+                <img src="k2.png" alt="Solar energy radiating across deep space" loading="lazy">
+              </div>
+            </article>
+
+            <article class="story-step" data-step="1">
+              <div class="story-step-num">02</div>
+              <span class="eyebrow eyebrow-light">Built to Endure</span>
+              <h3>20–25 years of clean, low-maintenance generation.</h3>
+              <p>A rooftop system typically pays for itself in a few years and keeps generating free power for 20 to 25 years after that — with minimal upkeep, government subsidy eligibility, and zero running emissions.</p>
+              <div class="story-step-media-mobile">
+                <img src="k1.png" alt="Intense solar corona illustrating long-term generation" loading="lazy">
+              </div>
+            </article>
+
+            <article class="story-step" data-step="2">
+              <div class="story-step-num">03</div>
+              <span class="eyebrow eyebrow-light">On-Ground EPC</span>
+              <h3>Engineered for Rayalaseema rooftops.</h3>
+              <p>Based in Kurnool, Andhra Pradesh, RAYKON SOLAR manages site survey, engineering design, procurement, installation, commissioning, and post-installation support under one roof.</p>
+              <div class="story-step-media-mobile">
+                <img src="assets/images/epc-engineers.jpg" alt="Solar EPC engineer installing panels on a roof" loading="lazy">
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ABOUT & COMPANY OVERVIEW (LIGHT EDITORIAL SECTION) ============ -->
+    <section id="about" class="about-section theme-light">
+      <div class="container">
+        <div class="about-header-row">
+          <div class="about-headline-col reveal">
+            <span class="eyebrow eyebrow-dark">Company Identity</span>
+            <h2 class="section-title dark">Built on-ground, trusted by 620+ customers.</h2>
+          </div>
+          <div class="about-lead-col reveal">
+            <p class="about-lead-text">
+              RAYKON POWER SYSTEM (RAYKON SOLAR) is a professionally managed renewable energy company based in Kurnool, Andhra Pradesh — specializing in solar EPC services, rooftop installations, energy-efficient solutions and after-sales support.
+            </p>
+            <p class="about-body-text">
+              Over five years we have built our reputation across the Rayalaseema region on technical expertise, ethical practice, and long-term customer relationships.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-editorial-grid">
+          <div class="about-photo-panel reveal">
+            <div class="photo-frame-editorial">
+              <img
+                src="assets/images/epc-engineers.jpg"
+                alt="RAYKON SOLAR technician installing high-efficiency monocrystalline solar module"
+                loading="lazy">
+            </div>
+            <div class="about-photo-caption">
+              <span>Headquartered in Kurnool · Serving Kurnool &amp; Anantapur</span>
+              <button type="button" id="about-survey-btn" class="inline-action-link">
+                Schedule a Site Survey →
+              </button>
+            </div>
+          </div>
+
+          <div class="about-facts-panel">
+            <div class="facts-grid" id="about-facts-grid">
+              <div class="fact-tile reveal">
+                <span class="fact-index">01</span>
+                <div class="fact-value">Kurnool</div>
+                <div class="fact-label">Head Office, Andhra Pradesh</div>
+              </div>
+              <div class="fact-tile reveal">
+                <span class="fact-index">02</span>
+                <div class="fact-value">Kurnool &amp; Anantapur</div>
+                <div class="fact-label">Primary Service Districts</div>
+              </div>
+              <div class="fact-tile reveal">
+                <span class="fact-index">03</span>
+                <div class="fact-value">6 + 6</div>
+                <div class="fact-label">Sales &amp; Technical Engineers</div>
+              </div>
+              <div class="fact-tile reveal">
+                <span class="fact-index">04</span>
+                <div class="fact-value">4 + 5</div>
+                <div class="fact-label">Office Staff &amp; Channel Associates</div>
+              </div>
+            </div>
+
+            <!-- Team Structure Breakdown -->
+            <div class="team-band reveal" aria-label="Our Team Structure">
+              <div class="team-band-header">
+                <span class="eyebrow eyebrow-dark">Our Team</span>
+                <h3>People on the ground, not a call center.</h3>
+              </div>
+              <div class="team-metrics-row" id="team-metrics-row">
+                <div class="team-stat">
+                  <strong class="counter" data-target="6" data-suffix="">6</strong>
+                  <span>Sales &amp; Business Development professionals</span>
+                </div>
+                <div class="team-stat">
+                  <strong class="counter" data-target="6" data-suffix="">6</strong>
+                  <span>Experienced installation &amp; service engineers</span>
+                </div>
+                <div class="team-stat">
+                  <strong class="counter" data-target="4" data-suffix="">4</strong>
+                  <span>Administrative &amp; customer support staff</span>
+                </div>
+                <div class="team-stat">
+                  <strong class="counter" data-target="5" data-suffix="">5</strong>
+                  <span>Commission-based channel associates</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. SERVICES & SOLUTIONS ============ -->
+    <section id="services" class="services-section theme-light-alt">
+      <div class="container">
+        <div class="services-header reveal">
+          <div>
+            <span class="eyebrow eyebrow-dark">Core Business Areas</span>
+            <h2 class="section-title dark">Complete renewable energy solutions, end to end.</h2>
+            <p class="section-lead dark">
+              Site survey, engineering, design, procurement, installation, commissioning and post-installation support — all under one roof.
+            </p>
+          </div>
+          <div class="services-filter-bar" role="tablist" aria-label="Filter solar solutions by category">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All 11 Solutions</button>
+            <button type="button" class="filter-tab" data-filter="solar-epc" role="tab" aria-selected="false">Solar EPC</button>
+            <button type="button" class="filter-tab" data-filter="storage-hybrid" role="tab" aria-selected="false">Hybrid &amp; Storage</button>
+            <button type="button" class="filter-tab" data-filter="thermal-specialty" role="tab" aria-selected="false">Thermal &amp; Specialty</button>
+            <button type="button" class="filter-tab" data-filter="lifecycle-care" role="tab" aria-selected="false">O&amp;M Care</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <!-- Dynamically populated from config.js with real photography, descriptions & interactions -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PROJECTS & INSTALLATIONS ============ -->
+    <section id="projects" class="projects-section theme-dark">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div>
+            <span class="eyebrow eyebrow-light">Major Projects Executed</span>
+            <h2 class="section-title light">Plants running today, not just on a brochure.</h2>
+          </div>
+          <p class="section-lead light">
+            620+ residential, commercial &amp; industrial installations completed across Kurnool and Anantapur — serving homes, hospitals, warehouses, cold storage units, apartments and educational institutions.
+          </p>
+        </div>
+
+        <div class="projects-editorial-grid" id="projects-grid">
+          <!-- Populated from config.js -->
+        </div>
+
+        <!-- PM Surya Ghar Callout -->
+        <div class="surya-banner reveal" id="surya">
+          <div class="surya-banner-left">
+            <span class="eyebrow eyebrow-light">Government Scheme Support</span>
+            <h3>Active PM Surya Ghar: Muft Bijli Yojana partner</h3>
+            <p>
+              We assist homeowners through technical consultation, installation, documentation support, and after-sales service under the government’s residential rooftop solar programme.
+            </p>
+          </div>
+          <div class="surya-banner-right">
+            <div class="surya-badge">Govt. Scheme Support</div>
+            <button type="button" id="surya-survey-btn" class="btn btn-primary">
+              Check Rooftop Eligibility →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. WHY CHOOSE RAYKON SOLAR + VISION ============ -->
+    <section id="why" class="why-section theme-light">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-sticky-col">
+            <div class="why-sticky-inner reveal">
+              <span class="eyebrow eyebrow-dark">Why Partner With Us</span>
+              <h2 class="section-title dark">Reasons that hold up on the roof, not just on paper.</h2>
+              <p class="section-lead dark">
+                Every installation is backed by an experienced local workforce across Kurnool and Anantapur, engineered for safety, compliance, and long-term generation.
+              </p>
+              <div class="why-visual-card">
+                <img
+                  src="assets/images/commercial-plant.jpg"
+                  alt="Precision rooftop solar panel array installed for commercial power generation"
+                  loading="lazy">
+                <div class="why-visual-meta">
+                  <strong>620+</strong>
+                  <span>Commissioned Systems in Rayalaseema</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-list-col">
+            <ol class="why-reasons-list" id="why-reasons-list">
+              <!-- Populated cleanly from config.js -->
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISION STATEMENT BAND ============ -->
+    <section id="vision" class="vision-section theme-dark">
+      <div class="vision-bg" data-parallax="0.12">
+        <img src="k3.png" alt="" aria-hidden="true" loading="lazy">
+        <div class="vision-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container vision-content reveal">
+        <span class="eyebrow eyebrow-light">Our Vision</span>
+        <blockquote class="vision-quote">
+          “To become one of the most trusted renewable energy solution providers in Kurnool and Anantapur — delivering innovative, efficient and sustainable energy solutions while creating long-term value for customers and partners.”
+        </blockquote>
+        <div class="vision-attrib">RAYKON SOLAR · CLEAN ENERGY. BRIGHTER FUTURE.</div>
+      </div>
+    </section>
+
+    <!-- ============ 7. CONTACT & ENQUIRY SECTION ============ -->
+    <section id="contact" class="contact-section theme-charcoal">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info-col reveal">
+            <span class="eyebrow eyebrow-light">Contact &amp; Site Survey</span>
+            <h2 class="section-title light">Ready to put your rooftop to work?</h2>
+            <p class="section-lead light">
+              Get a free site survey and a solar system sized for your actual electricity load — residential, commercial, or industrial.
+            </p>
+
+            <div class="contact-details-list">
+              <a href="tel:+918977728273" class="contact-detail-card">
+                <span class="detail-kicker">Direct Phone</span>
+                <span class="detail-value">+91 89777 28273</span>
+                <span class="detail-action">Tap to call our team →</span>
+              </a>
+
+              <a href="https://wa.me/918977728273" target="_blank" rel="noopener noreferrer" class="contact-detail-card">
+                <span class="detail-kicker">WhatsApp Desk</span>
+                <span class="detail-value">+91 89777 28273</span>
+                <span class="detail-action">Message on WhatsApp →</span>
+              </a>
+
+              <div class="contact-detail-card contact-detail-static">
+                <span class="detail-kicker">Head Office &amp; Service Area</span>
+                <span class="detail-value">Kurnool, Andhra Pradesh</span>
+                <span class="detail-action">Serving Kurnool &amp; Anantapur Districts</span>
+              </div>
+
+              <div class="contact-detail-card contact-detail-static">
+                <span class="detail-kicker">Official Web Domain</span>
+                <span class="detail-value">www.raykonpowersystem.com</span>
+                <span class="detail-action">RAYKON SOLAR · Solar EPC &amp; Distribution</span>
+              </div>
+            </div>
+
+            <div class="contact-quick-actions">
+              <button type="button" id="contactSurveyBtn" class="btn btn-outline-light">
+                Open Quick Survey Modal
+              </button>
+            </div>
+          </div>
+
+          <!-- Inline Site Survey & Consultation Form -->
+          <div class="contact-form-col reveal">
+            <div class="enquiry-panel">
+              <div class="enquiry-panel-head">
+                <span class="eyebrow eyebrow-light">Free Site Survey Request</span>
+                <h3>Tell us where to send our engineering team.</h3>
+                <p>Complete the form below to send your survey request directly to our team via WhatsApp.</p>
+              </div>
+
+              <form id="contactEnquiryForm" novalidate>
+                <div class="form-row">
+                  <div class="field-group">
+                    <label for="cf-name">Full Name <span class="req">*</span></label>
+                    <input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="Enter your full name">
+                    <span class="field-error" id="cf-name-error" role="alert"></span>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="cf-phone">Phone Number <span class="req">*</span></label>
+                    <input type="tel" id="cf-phone" name="phone" required autocomplete="tel" placeholder="10-digit mobile number">
+                    <span class="field-error" id="cf-phone-error" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="field-group">
+                    <label for="cf-location">Location <span class="req">*</span></label>
+                    <input type="text" id="cf-location" name="location" required placeholder="Village / Town, District (e.g., Kurnool)">
+                    <span class="field-error" id="cf-location-error" role="alert"></span>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="cf-service">Solution Type</label>
+                    <select id="cf-service" name="service">
+                      <option value="General Solar Consultation">General Solar Consultation</option>
+                      <option value="Residential Rooftop Solar">Residential Rooftop Solar</option>
+                      <option value="Commercial Rooftop Plants">Commercial Rooftop Plants</option>
+                      <option value="Industrial Solar Projects">Industrial Solar Projects</option>
+                      <option value="Hybrid Solar Systems">Hybrid Solar Systems</option>
+                      <option value="Solar Battery Backup">Solar Battery Backup</option>
+                      <option value="PM Surya Ghar Residential Subsidy">PM Surya Ghar Residential Subsidy</option>
+                      <option value="Solar Water Heating">Solar Water Heating</option>
+                      <option value="Heat Pump Solutions">Heat Pump Solutions</option>
+                      <option value="Domestic Wind Energy">Domestic Wind Energy</option>
+                      <option value="Annual Maintenance (AMC)">Annual Maintenance (AMC)</option>
+                      <option value="Operation & Maintenance">Operation &amp; Maintenance</option>
+                      <option value="Solar Fencing Systems">Solar Fencing Systems</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="cf-notes">Project Details (Optional)</label>
+                  <textarea id="cf-notes" name="notes" rows="3" placeholder="Approximate monthly electricity bill, roof type, or capacity requirement"></textarea>
+                </div>
+
+                <div id="cf-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                  Send Survey Request via WhatsApp →
+                </button>
+                <p class="form-disclaimer">
+                  Opens WhatsApp with your details pre-filled for <a href="tel:+918977728273">+91 89777 28273</a> so our team can schedule your callback.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#hero" class="footer-brand-lockup">
+            <img src="assets/images/raykon-mark.svg" alt="" width="44" height="26">
+            <div>
+              <div class="footer-brand-name">RAYKON SOLAR</div>
+              <div class="footer-brand-tagline">CLEAN ENERGY. BRIGHTER FUTURE.</div>
+            </div>
+          </a>
+          <p class="footer-summary">
+            RAYKON POWER SYSTEM — Solar EPC, rooftop installations, energy-efficient solutions, and after-sales service across Kurnool and Anantapur, Andhra Pradesh.
+          </p>
+          <button type="button" id="replay-intro-btn" class="footer-replay-btn">
+            ↺ Replay 16s Brand Film
+          </button>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#story">Our Solar Story</a></li>
+            <li><a href="#about">Company Overview</a></li>
+            <li><a href="#services">Services &amp; Solutions</a></li>
+            <li><a href="#projects">Major Projects</a></li>
+            <li><a href="#why">Why Partner With Us</a></li>
+            <li><a href="#contact">Contact &amp; Survey</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h4 class="footer-heading">Verified Contact</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <span class="footer-label">Phone / Call</span>
+              <a href="tel:+918977728273">+91 89777 28273</a>
+            </li>
+            <li>
+              <span class="footer-label">WhatsApp</span>
+              <a href="https://wa.me/918977728273" target="_blank" rel="noopener noreferrer">Chat on WhatsApp (+91 89777 28273)</a>
+            </li>
+            <li>
+              <span class="footer-label">Head Office</span>
+              <span>Kurnool, Andhra Pradesh</span>
+            </li>
+            <li>
+              <span class="footer-label">Districts Served</span>
+              <span>Kurnool &amp; Anantapur</span>
+            </li>
+            <li>
+              <span class="footer-label">Website</span>
+              <span>www.raykonpowersystem.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 RAYKON SOLAR (RAYKON POWER SYSTEM). All rights reserved.</span>
+        <span>Solar EPC · Installation · Distribution · Kurnool, Andhra Pradesh</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL: OUR SOLAR STORY & MAJOR PROJECTS ============ -->
+  <div class="modal-overlay" id="solarModal" role="dialog" aria-modal="true" aria-labelledby="solarModalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeSolarModal" aria-label="Close modal">✕</button>
+      <span class="eyebrow eyebrow-light">Our Solar Story</span>
+      <h3 id="solarModalTitle">What solar does, and what we’ve already built.</h3>
+      <p class="modal-sub">A quick primer, plus every major plant we’ve commissioned so far.</p>
+      <div class="modal-solar-blurb">
+        Solar panels convert sunlight directly into electricity, cutting your dependence on grid power and lowering your monthly bill from day one. A rooftop system typically pays for itself in a few years and keeps generating free power for 20-25 years after that, with very little maintenance. It also qualifies for government incentives like the PM Surya Ghar scheme, and every unit you generate is clean power with zero running emissions.
+      </div>
+      <span class="eyebrow eyebrow-light">Major Projects Executed</span>
+      <div class="modal-proj-list">
+        <div class="modal-proj-row"><span class="kwp-tag">200 KWP</span><span class="site-name">Commercial Rooftop Solar Power Plant</span></div>
+        <div class="modal-proj-row"><span class="kwp-tag">100 KWP</span><span class="site-name">Ashwini Hospital</span></div>
+        <div class="modal-proj-row"><span class="kwp-tag">100 KWP</span><span class="site-name">Deepak Teja Hospital</span></div>
+        <div class="modal-proj-row"><span class="kwp-tag">100 KWP</span><span class="site-name">Vijaya Hospital</span></div>
+        <div class="modal-proj-row"><span class="kwp-tag">100 KWP</span><span class="site-name">Rayalaseema Cold Storage</span></div>
+      </div>
+      <p class="modal-proj-footer">Plus 620+ residential, commercial &amp; industrial installations across Kurnool and Anantapur.</p>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: FREE SITE SURVEY LEAD FORM ============ -->
+  <div class="modal-overlay" id="surveyModal" role="dialog" aria-modal="true" aria-labelledby="surveyModalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeSurveyModal" aria-label="Close modal">✕</button>
+      <span class="eyebrow eyebrow-light">Free Site Survey</span>
+      <h3 id="surveyModalTitle">Tell us where to send our team.</h3>
+      <p class="modal-sub">Share a few details and we’ll reach out to schedule your free survey.</p>
+      <form id="surveyForm" novalidate>
+        <div class="field-group">
+          <label for="sf-name">Full Name <span class="req">*</span></label>
+          <input type="text" id="sf-name" required autocomplete="name" placeholder="Your name">
+          <span class="field-error" id="sf-name-error" role="alert"></span>
+        </div>
+        <div class="field-group">
+          <label for="sf-phone">Phone Number <span class="req">*</span></label>
+          <input type="tel" id="sf-phone" required autocomplete="tel" placeholder="10-digit mobile number">
+          <span class="field-error" id="sf-phone-error" role="alert"></span>
+        </div>
+        <div class="field-group">
+          <label for="sf-location">Location <span class="req">*</span></label>
+          <input type="text" id="sf-location" required placeholder="Village / Town, District">
+          <span class="field-error" id="sf-location-error" role="alert"></span>
+        </div>
+        <div id="sf-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Send Request via WhatsApp →</button>
+        <p class="form-disclaimer">This opens WhatsApp with your details pre-filled, sent straight to our team (+91 89777 28273) so we can call you back.</p>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

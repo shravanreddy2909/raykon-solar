@@ -1,0 +1,86 @@
+/* ==========================================================================
+   RAYKON SOLAR — Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-obsidian: #080808;
+  --bg-charcoal: #141414;
+  --bg-graphite: #1c1c1c;
+  --bg-ivory: #f5f1e8;
+  --bg-paper: #faf8f3;
+  --bg-white: #ffffff;
+
+  /* Brand Accents */
+  --solar-orange: #ff7900;
+  --solar-gold: #ffb52e;
+  --solar-orange-deep: #d96000;
+
+  /* Typography & Neutrals */
+  --text-light: #f5f1e8;
+  --text-light-secondary: #c8c4bc;
+  --text-muted-dark: #9b978f;
+  --text-dark: #080808;
+  --text-dark-secondary: #2e2d2a;
+  --text-muted-light: #5d5a54;
+
+  /* Borders & Hairlines */
+  --border-dark: rgba(245, 241, 232, 0.12);
+  --border-dark-strong: rgba(245, 241, 232, 0.24);
+  --border-light: rgba(8, 8, 8, 0.12);
+  --border-light-strong: rgba(8, 8, 8, 0.24);
+  --border-orange: rgba(255, 121, 0, 0.6);
+
+  /* Typography Families */
+  --font-display: 'Manrope', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.5rem);
+  --text-3xl: clamp(2.125rem, 3.8vw, 3.25rem);
+  --text-hero: clamp(2.5rem, 5.4vw, 4.75rem);
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --section-pad: clamp(72px, 9vw, 132px);
+
+  /* Architectural Geometry */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-pill: 999px;
+
+  /* Motion & Easing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 220ms;
+  --dur-mid: 420ms;
+  --dur-slow: 750ms;
+
+  /* Layering */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 400;
+  --z-intro: 800;
+  --z-loader: 900;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-mid: 1ms;
+    --dur-slow: 1ms;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+}
